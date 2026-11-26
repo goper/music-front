@@ -1,0 +1,1 @@
+import{_ as e}from"./DH8b0bk7.js";import{e as t,f as n,o as _}from"./B0WHvDhR.js";import"./CBIhd_sf.js";const f=t({__name:"[version]",setup(r){return(a,c)=>{const o=e;return _(),n(o)}}});export{f as default};
