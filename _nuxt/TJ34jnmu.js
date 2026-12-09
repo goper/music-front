@@ -1,0 +1,1 @@
+import{_ as e}from"./C7XsWmJW.js";import{e as t,f as n,o as _}from"./cIJtES83.js";import"./BKBh8wGS.js";const f=t({__name:"listen",setup(r){return(a,c)=>{const o=e;return _(),n(o)}}});export{f as default};
