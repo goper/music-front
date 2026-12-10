@@ -1,0 +1,1 @@
+import{_ as e}from"./B-IOGqH1.js";import{e as t,f as n,o as _}from"./-jxxhhff.js";import"./C2tQ-nRH.js";const f=t({__name:"index",setup(r){return(a,c)=>{const o=e;return _(),n(o)}}});export{f as default};
